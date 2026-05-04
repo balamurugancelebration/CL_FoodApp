@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Successful - FoodApp</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <style>
+        .success-page {
+            text-align: center;
+            padding: var(--sp-6) 0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .success-icon {
+            width: 120px;
+            height: 120px;
+            background: #E8F8F3;
+            color: var(--success);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--sp-4);
+        }
+
+        .order-id {
+            background: var(--surface-secondary);
+            padding: 8px 16px;
+            border-radius: var(--radius-sm);
+            font-family: monospace;
+            display: inline-block;
+            margin: var(--sp-3) 0;
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <div class="success-page">
+            <div class="success-icon">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <h1>Order Placed Successfully!</h1>
+            <p class="mt-2 text-secondary">Thank you for ordering. Your food is being prepared and will be delivered shortly.</p>
+            
+            <div class="order-id">ORDER ID: #FA-928374</div>
+            
+            <div class="mt-4">
+                <a href="index.html" class="btn btn-primary">GO TO HOME</a>
+                <a href="restaurants.html" class="btn btn-secondary ml-2">BROWSE MORE</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

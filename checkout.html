@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - FoodApp</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <style>
+        .checkout-grid {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: var(--sp-4);
+            margin-top: var(--sp-6);
+        }
+
+        .checkout-step {
+            background: white;
+            padding: var(--sp-4);
+            box-shadow: var(--shadow-1);
+            margin-bottom: var(--sp-3);
+        }
+
+        .form-group {
+            margin-bottom: var(--sp-3);
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--divider);
+            border-radius: var(--radius-sm);
+        }
+
+        .payment-option {
+            border: 1px solid var(--divider);
+            padding: 16px;
+            margin-bottom: 12px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+        }
+
+        .payment-option.active {
+            border-color: var(--primary);
+            background: rgba(252, 128, 25, 0.05);
+        }
+
+        @media (max-width: 900px) {
+            .checkout-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body style="background: var(--surface-secondary);">
+
+    <main>
+        <div class="container">
+            <div class="checkout-grid">
+                <div class="checkout-main">
+                    <div class="checkout-step">
+                        <h3>1. Delivery Address</h3>
+                        <form id="checkout-form" class="mt-3">
+                            <div class="grid-2">
+                                <div class="form-group">
+                                    <label>Full Name</label>
+                                    <input type="text" placeholder="Enter your name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" placeholder="Enter phone number" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Address Line 1</label>
+                                <input type="text" placeholder="House No, Building Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Landmark (Optional)</label>
+                                <input type="text" placeholder="E.g. Near Central Park">
+                            </div>
+                        </form>
+                    </div>
+    
+                    <div class="checkout-step">
+                        <h3>2. Payment Method</h3>
+                        <div class="mt-3">
+                            <div class="payment-option active">
+                                <input type="radio" name="payment" checked>
+                                <div>
+                                    <div style="font-weight: 700;">Credit / Debit Card</div>
+                                    <div class="text-small text-secondary">Pay securely with your card</div>
+                                </div>
+                            </div>
+                            <div class="payment-option">
+                                <input type="radio" name="payment">
+                                <div>
+                                    <div style="font-weight: 700;">UPI / Netbanking</div>
+                                    <div class="text-small text-secondary">Google Pay, PhonePe, etc.</div>
+                                </div>
+                            </div>
+                            <div class="payment-option">
+                                <input type="radio" name="payment">
+                                <div>
+                                    <div style="font-weight: 700;">Cash on Delivery</div>
+                                    <div class="text-small text-secondary">Pay when you receive the food</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <button type="submit" form="checkout-form" class="btn btn-primary mt-3" style="width: 100%; padding: 16px;">PLACE ORDER</button>
+                </div>
+    
+                <div class="checkout-sidebar">
+                    <div class="checkout-step">
+                        <h3>Order Summary</h3>
+                        <div id="checkout-total" class="mt-3 text-center" style="font-size: 32px; font-weight: 700; color: var(--primary);">
+                            ₹0
+                        </div>
+                        <p class="text-center text-small text-secondary">Inc. all taxes and charges</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="bottom-nav">
+        <a href="index.html" class="bottom-nav-item" id="bottom-nav-home">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            <span>Home</span>
+        </a>
+        <a href="restaurants.html" class="bottom-nav-item" id="bottom-nav-restaurants">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+        </a>
+        <a href="cart.html" class="bottom-nav-item" id="bottom-nav-cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span>Cart</span>
+        </a>
+        <a href="about.html" class="bottom-nav-item" id="bottom-nav-about">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <span>About</span>
+        </a>
+        <a href="support.html" class="bottom-nav-item" id="bottom-nav-support">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            <span>Support</span>
+        </a>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

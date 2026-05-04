@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help & Support - FoodApp</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <style>
+        .support-grid {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: var(--sp-6);
+            margin-top: var(--sp-6);
+        }
+
+        .faq-item {
+            background: white;
+            padding: var(--sp-3);
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-1);
+            margin-bottom: var(--sp-2);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            box-shadow: var(--shadow-2);
+            transform: translateY(-2px);
+        }
+
+        .faq-item h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+        }
+
+        .contact-card {
+            background: white;
+            padding: var(--sp-4);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-2);
+            position: sticky;
+            top: 100px;
+        }
+
+        .form-group {
+            margin-bottom: var(--sp-2);
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--divider);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--divider);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            background: white;
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23FC8019' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 12px center;
+            background-size: 18px;
+            padding-right: 40px;
+            color: var(--text-primary);
+            transition: all 0.2s ease;
+        }
+
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(252, 128, 25, 0.1);
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(252, 128, 25, 0.1);
+        }
+
+        @media (max-width: 900px) {
+            .support-grid {
+                grid-template-columns: 1fr;
+            }
+            .contact-card {
+                position: static;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main>
+        <section class="hero-full reveal">
+            <div class="container">
+                <div class="hero-flex">
+                    <div class="hero-left">
+                        <span class="badge">24/7 ASSISTANCE</span>
+                        <h1>How can we <span class="text-orange">help you</span> today?</h1>
+                        <p>We're here to help you with any issues or questions you might have. Our dedicated team is available 24/7 to ensure your experience with FoodApp is seamless.</p>
+                        
+                        <div class="hero-stats">
+                            <div class="hero-stat">
+                                <strong>< 5 Min</strong>
+                                <span>Response Time</span>
+                            </div>
+                            <div class="hero-stat">
+                                <strong>24/7</strong>
+                                <span>Availability</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-right">
+                        <div class="hero-image-main">
+                            <img src="https://images.pexels.com/photos/8867431/pexels-photo-8867431.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Customer Support">
+                            <div class="floating-card top-right">
+                                <span>💬 Live Chat</span>
+                                <small>Online Now</small>
+                            </div>
+                            <div class="floating-card bottom-left">
+                                <span>📞 Call Us</span>
+                                <small>1800-FOOD-APP</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container mb-6">
+            <div class="support-grid">
+                <div class="faq-list">
+                    <h2 class="mb-4 reveal">Frequently Asked Questions</h2>
+                    
+                    <div class="faq-item reveal">
+                        <h3>How can I track my order?</h3>
+                        <p>You can track your order in real-time from the "Orders" section in your account. We'll also send you SMS updates.</p>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <h3>What are the delivery charges?</h3>
+                        <p>Delivery charges vary based on distance and order value. You can see the exact charge in your cart before checkout.</p>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <h3>How do I cancel my order?</h3>
+                        <p>Orders can be cancelled within 1 minute of placement. After that, the restaurant starts preparing your food and cancellation may not be possible.</p>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <h3>Can I change my delivery address?</h3>
+                        <p>Address changes are possible before the order is picked up by our delivery partner. Please contact support immediately for assistance.</p>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <h3>My food was not as expected, what should I do?</h3>
+                        <p>We're sorry to hear that. Please use the contact form or call our support line within 2 hours of delivery for a resolution.</p>
+                    </div>
+                </div>
+
+                <div class="contact-card reveal">
+                    <h2 class="mb-3">Contact Us</h2>
+                    <form id="support-form">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="Email for reply" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Issue Type</label>
+                            <select name="issue-type" required>
+                                <option value="" disabled selected>Select an issue</option>
+                                <option>Order Status</option>
+                                <option>Payment Issue</option>
+                                <option>Refund Request</option>
+                                <option>Restaurant Feedback</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea placeholder="How can we help?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">SEND MESSAGE</button>
+                    </form>
+
+                    <div class="mt-4 pt-4" style="border-top: 1px solid var(--divider);">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-orange">📞</span>
+                            <span>1800-FOOD-APP</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-orange">✉️</span>
+                            <span>support@foodapp.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="bottom-nav">
+        <a href="index.html" class="bottom-nav-item" id="bottom-nav-home">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            <span>Home</span>
+        </a>
+        <a href="restaurants.html" class="bottom-nav-item" id="bottom-nav-restaurants">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+        </a>
+        <a href="cart.html" class="bottom-nav-item" id="bottom-nav-cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span>Cart</span>
+        </a>
+        <a href="about.html" class="bottom-nav-item" id="bottom-nav-about">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <span>About</span>
+        </a>
+        <a href="support.html" class="bottom-nav-item" id="bottom-nav-support">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            <span>Support</span>
+        </a>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<div class="cart-item" id="cart-item-{{id}}">
+    <div class="cart-item-info">
+        <div class="food-type-icon {{vegClass}}"></div>
+        <h4 class="food-name">{{name}}</h4>
+        <p class="text-small">₹{{price}}</p>
+    </div>
+    <div class="cart-item-actions">
+        <div class="quantity-control">
+            <button onclick="updateQuantity('{{id}}', -1)">-</button>
+            <span class="qty">{{quantity}}</span>
+            <button onclick="updateQuantity('{{id}}', 1)">+</button>
+        </div>
+        <div class="cart-item-total">₹{{total}}</div>
+    </div>
+</div>

@@ -1,0 +1,12 @@
+<div class="food-card">
+    <div class="food-info">
+        <div class="food-type-icon {{vegClass}}"></div>
+        <h4 class="food-name">{{name}}</h4>
+        <p class="food-price">₹{{price}}</p>
+        <p class="food-desc">{{description}}</p>
+    </div>
+    <div class="food-img-wrapper">
+        <img src="{{image}}" alt="{{name}}">
+        <button class="add-item-btn" onclick="addToCart('{{id}}', '{{resId}}')">ADD</button>
+    </div>
+</div>

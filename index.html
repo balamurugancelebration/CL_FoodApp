@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodApp - Order Food Online</title>
+    <meta name="description" content="Order delicious food from your favorite restaurants with FoodApp. Fast delivery and best prices.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Header will be injected by main.js -->
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-full reveal">
+            <div class="container">
+                <div class="hero-flex">
+                    <div class="hero-left">
+                        <span class="badge">#1 Food Delivery App</span>
+                        <h1>Deliciousness <br>Delivered to <span class="text-orange">Your Door</span></h1>
+                        <p>Experience the quickest delivery from top restaurants in your city. Fresh, hot, and delicious food just a tap away.</p>
+                        
+                        <div class="hero-search-wrapper">
+                            <div class="location-picker">
+                                <span>📍</span>
+                                <input type="text" placeholder="Enter delivery location...">
+                            </div>
+                            <button class="btn btn-primary">Find Food</button>
+                        </div>
+
+                        <div class="hero-stats">
+                            <div class="hero-stat">
+                                <strong>500+</strong>
+                                <span>Restaurants</span>
+                            </div>
+                            <div class="hero-stat">
+                                <strong>100k+</strong>
+                                <span>Happy Users</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-right">
+                        <div class="hero-image-main">
+                            <img src="https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Delicious Food">
+                            <div class="floating-card top-right">
+                                <span>⭐ 4.9</span>
+                                <small>Best Rated</small>
+                            </div>
+                            <div class="floating-card bottom-left">
+                                <span>🚀 20 Min</span>
+                                <small>Fast Delivery</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>What's on your mind?</h2>
+                </div>
+                <div class="category-scroll grid-reveal" id="category-list">
+                    <!-- Categories will be injected here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Restaurants -->
+        <section class="section bg-light">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Top restaurant chains in your city</h2>
+                </div>
+                <div class="grid-3 grid-reveal" id="featured-restaurants">
+                    <!-- Featured restaurants will be injected here -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer will be injected by main.js -->
+    
+    <!-- Mobile Bottom Navigation -->
+    <div class="bottom-nav">
+        <a href="index.html" class="bottom-nav-item" id="bottom-nav-home">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            <span>Home</span>
+        </a>
+        <a href="restaurants.html" class="bottom-nav-item" id="bottom-nav-restaurants">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+        </a>
+        <a href="cart.html" class="bottom-nav-item" id="bottom-nav-cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span>Cart</span>
+        </a>
+        <a href="about.html" class="bottom-nav-item" id="bottom-nav-about">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <span>About</span>
+        </a>
+        <a href="support.html" class="bottom-nav-item" id="bottom-nav-support">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            <span>Support</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

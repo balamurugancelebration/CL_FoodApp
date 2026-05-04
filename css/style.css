@@ -1,0 +1,211 @@
+/* 
+ * Food Delivery App - Core Styles
+ * Based on DESIGN.md
+ */
+
+:root {
+    /* Colors */
+    --primary: #FC8019;
+    --primary-dark: #000000;
+    --success: #03AA63;
+    --warning: #F39C12;
+    --error: #E74C3C;
+    --link: #0066CC;
+    
+    --text-primary: #1C1C1C;
+    --text-secondary: #6F6F6F;
+    --text-tertiary: #9B9B9B;
+    
+    --divider: #E8E8E8;
+    --bg-light: #FAFAFA;
+    --bg-white: #FFFFFF;
+    
+    --surface-secondary: #F5F5F5;
+    --border-subtle: #E8E8E8;
+    --border-medium: #D0D0D0;
+    
+    /* Typography */
+    --font-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    
+    /* Spacing */
+    --sp-05: 4px;
+    --sp-1: 8px;
+    --sp-15: 12px;
+    --sp-2: 16px;
+    --sp-25: 20px;
+    --sp-3: 24px;
+    --sp-4: 32px;
+    --sp-5: 40px;
+    --sp-6: 48px;
+    
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-full: 50%;
+    
+    /* Shadows */
+    --shadow-1: 0px 1px 4px rgba(0, 0, 0, 0.08);
+    --shadow-2: 0px 2px 8px rgba(0, 0, 0, 0.12);
+    --shadow-3: 0px 4px 12px rgba(0, 0, 0, 0.16);
+    --shadow-4: 0px 8px 24px rgba(0, 0, 0, 0.2);
+    --shadow-orange: 0px 2px 8px rgba(252, 128, 25, 0.2);
+    
+    /* Layout */
+    --container-max: 1440px;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--text-primary);
+    background-color: var(--bg-white);
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+h1 { font-size: 36px; line-height: 44px; letter-spacing: -0.3px; }
+h2 { font-size: 28px; line-height: 36px; }
+h3 { font-size: 24px; line-height: 32px; }
+h4 { font-size: 18px; line-height: 26px; }
+
+p {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--text-secondary);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.2s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.container {
+    max-width: 1700px;
+    margin: 0 auto;
+    padding: 0 var(--sp-4);
+}
+
+/* Utility Classes */
+.mt-1 { margin-top: var(--sp-1); }
+.mt-2 { margin-top: var(--sp-2); }
+.mt-3 { margin-top: var(--sp-3); }
+.mt-4 { margin-top: var(--sp-4); }
+
+.mb-1 { margin-bottom: var(--sp-1); }
+.mb-2 { margin-bottom: var(--sp-2); }
+.mb-3 { margin-bottom: var(--sp-3); }
+.mb-4 { margin-bottom: var(--sp-4); }
+
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-1 { gap: var(--sp-1); }
+.gap-2 { gap: var(--sp-2); }
+
+.text-center { text-align: center; }
+.text-orange { color: var(--primary); }
+.text-secondary { color: var(--text-secondary); }
+.text-small { font-size: 14px; }
+
+/* --- Animations --- */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.reveal {
+    opacity: 0;
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    animation: fadeInUp 0.6s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Staggered entry for grids */
+.grid-reveal > * {
+    opacity: 0;
+}
+
+.grid-reveal.active > *:nth-child(1) { animation: fadeInUp 0.6s ease forwards 0.1s; }
+.grid-reveal.active > *:nth-child(2) { animation: fadeInUp 0.6s ease forwards 0.15s; }
+.grid-reveal.active > *:nth-child(3) { animation: fadeInUp 0.6s ease forwards 0.2s; }
+.grid-reveal.active > *:nth-child(4) { animation: fadeInUp 0.6s ease forwards 0.25s; }
+.grid-reveal.active > *:nth-child(5) { animation: fadeInUp 0.6s ease forwards 0.3s; }
+.grid-reveal.active > *:nth-child(6) { animation: fadeInUp 0.6s ease forwards 0.35s; }
+.grid-reveal.active > *:nth-child(7) { animation: fadeInUp 0.6s ease forwards 0.4s; }
+.grid-reveal.active > *:nth-child(8) { animation: fadeInUp 0.6s ease forwards 0.45s; }
+.grid-reveal.active > *:nth-child(9) { animation: fadeInUp 0.6s ease forwards 0.5s; }
+.grid-reveal.active > *:nth-child(10) { animation: fadeInUp 0.6s ease forwards 0.55s; }
+.grid-reveal.active > *:nth-child(11) { animation: fadeInUp 0.6s ease forwards 0.6s; }
+.grid-reveal.active > *:nth-child(12) { animation: fadeInUp 0.6s ease forwards 0.65s; }
+.grid-reveal.active > *:nth-child(13) { animation: fadeInUp 0.6s ease forwards 0.7s; }
+.grid-reveal.active > *:nth-child(14) { animation: fadeInUp 0.6s ease forwards 0.75s; }
+.grid-reveal.active > *:nth-child(15) { animation: fadeInUp 0.6s ease forwards 0.8s; }
+.grid-reveal.active > *:nth-child(16) { animation: fadeInUp 0.6s ease forwards 0.85s; }
+.grid-reveal.active > *:nth-child(17) { animation: fadeInUp 0.6s ease forwards 0.9s; }
+.grid-reveal.active > *:nth-child(18) { animation: fadeInUp 0.6s ease forwards 0.95s; }
+.grid-reveal.active > *:nth-child(19) { animation: fadeInUp 0.6s ease forwards 1.0s; }
+.grid-reveal.active > *:nth-child(20) { animation: fadeInUp 0.6s ease forwards 1.05s; }

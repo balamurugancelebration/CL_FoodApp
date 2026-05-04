@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - FoodApp</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <style>
+        .cart-container {
+            max-width: 900px;
+            margin: var(--sp-6) auto;
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: var(--sp-4);
+        }
+
+        .cart-items-box {
+            background: white;
+            padding: var(--sp-4);
+            box-shadow: var(--shadow-1);
+        }
+
+        .cart-summary-box {
+            background: white;
+            padding: var(--sp-4);
+            box-shadow: var(--shadow-1);
+            height: fit-content;
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--sp-2) 0;
+            border-bottom: 1px solid var(--divider);
+        }
+
+        .quantity-control {
+            display: flex;
+            align-items: center;
+            border: 1px solid var(--divider);
+            padding: 4px;
+            gap: 12px;
+        }
+
+        .quantity-control button {
+            background: none;
+            border: none;
+            color: var(--success);
+            font-weight: 700;
+            font-size: 18px;
+            padding: 0 8px;
+        }
+
+        .cart-total-row {
+            display: flex;
+            justify-content: space-between;
+            margin-top: var(--sp-3);
+            font-weight: 700;
+            font-size: 18px;
+            border-top: 2px solid var(--text-primary);
+            padding-top: var(--sp-2);
+        }
+
+        @media (max-width: 900px) {
+            .cart-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body style="background: var(--surface-secondary);">
+
+    <main>
+        <div class="container">
+            <div class="cart-container">
+                <div class="cart-items-box">
+                    <h3>Cart Items</h3>
+                    <div id="cart-items-list" class="mt-3">
+                        <!-- Items will be injected here -->
+                    </div>
+                </div>
+    
+                <div class="cart-summary-box">
+                    <h3>Order Summary</h3>
+                    <div class="mt-3">
+                        <div class="flex justify-between mb-1">
+                            <span>Subtotal</span>
+                            <span id="cart-total-price">₹0</span>
+                        </div>
+                        <div class="flex justify-between mb-1 text-small text-secondary">
+                            <span>Delivery Fee</span>
+                            <span>₹40</span>
+                        </div>
+                        <div class="flex justify-between mb-2 text-small text-secondary">
+                            <span>Taxes and Charges</span>
+                            <span>₹25</span>
+                        </div>
+                        
+                        <div class="cart-total-row">
+                            <span>Total</span>
+                            <span id="grand-total">₹0</span>
+                        </div>
+                        
+                        <a href="checkout.html" class="btn btn-primary mt-4" style="width: 100%;">PROCEED TO CHECKOUT</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <div class="bottom-nav">
+        <a href="index.html" class="bottom-nav-item" id="bottom-nav-home">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            <span>Home</span>
+        </a>
+        <a href="restaurants.html" class="bottom-nav-item" id="bottom-nav-restaurants">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <span>Search</span>
+        </a>
+        <a href="cart.html" class="bottom-nav-item" id="bottom-nav-cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span>Cart</span>
+        </a>
+        <a href="about.html" class="bottom-nav-item" id="bottom-nav-about">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <span>About</span>
+        </a>
+        <a href="support.html" class="bottom-nav-item" id="bottom-nav-support">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+            <span>Support</span>
+        </a>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Additional logic for cart page totals
+        window.addEventListener('cartUpdated', () => {
+            const total = Cart.getTotalPrice();
+            if (total > 0) {
+                document.getElementById('grand-total').textContent = `₹${total + 40 + 25}`;
+            } else {
+                document.getElementById('grand-total').textContent = `₹0`;
+            }
+        });
+        
+        // Initial set
+        setTimeout(() => {
+            const total = Cart.getTotalPrice();
+            if (total > 0) {
+                document.getElementById('grand-total').textContent = `₹${total + 40 + 25}`;
+            }
+        }, 100);
+    </script>
+</body>
+</html>
